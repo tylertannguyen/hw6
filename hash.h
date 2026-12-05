@@ -33,6 +33,12 @@ struct MyStringHash {
             }
             end = start;
         }
+
+        // Test print loop for w values
+        for (int i = 0; i < 5; ++i) {
+            std::cout << "w[" << i << "] = " << w[i] << '\n';
+        }
+
         unsigned long long hash = 0;
         for (int i = 0; i < 5; ++i) {
             hash += rValues[i] * w[i];
